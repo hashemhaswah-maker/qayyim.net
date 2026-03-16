@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-950: #181b20;
+  --color-zinc-900: #1d2127;
+  --color-zinc-800: #2a2f37;
+  --color-zinc-400: #8893A8;
+  --color-zinc-300: #a0abc0;
+  --color-zinc-500: #6b7280;
+  --color-orange-500: #ff5208;
+  --color-orange-600: #e04806;
+  --color-orange-400: #ff7a40;
+}
